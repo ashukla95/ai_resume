@@ -234,6 +234,8 @@ if __name__ == "__main__":
     gr.ChatInterface(
         ai_resume.chat,
         type="messages"
-    ).launch()
+    ).launch(
+        share=True
+    )
 
     
